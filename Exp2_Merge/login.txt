@@ -1,0 +1,8 @@
+mkdir xyz
+cd xyz
+git init
+touch login.txt
+git add login.txt
+git commit -m "login code committed"
+git branch feature-branch
+git checkout feature-branch

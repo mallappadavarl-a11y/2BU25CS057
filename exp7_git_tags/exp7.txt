@@ -1,0 +1,11 @@
+mkdir exp7-tags
+cd exp7-tags
+git init
+git checkout -B master
+echo "Release ready source code" > app.txt
+git add app.py
+git commit -m "complete initial release version of project v1.0"
+git tag v1.0
+git tag
+git show v1.0
+git log --oneline --decorate -n1

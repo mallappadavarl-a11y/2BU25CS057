@@ -1,0 +1,9 @@
+mkdir your-project-directory
+cd your-project-directory
+git config --global user.name "xyz"
+git config --global user.email "xyz.com"
+git init
+touch your-new-file.txt
+git add your-new-file.txt
+git add .
+git commit -m "Initial commit - adding a new file"

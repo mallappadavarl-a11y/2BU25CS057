@@ -1,0 +1,11 @@
+touch payment.txt
+git add payment.txt
+git commit -m "feature-branch committed"
+git checkout master
+ls
+git merge feature-branch
+git branch --merged master
+git commit -m "Merge feature-branch into master"
+git log --oneline --graph
+ls
+git branch -d feature-branch

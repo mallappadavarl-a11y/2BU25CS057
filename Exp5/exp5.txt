@@ -1,0 +1,23 @@
+mkdir exp5-fetch-rebase
+cd exp5-fetch-rebase
+git init
+git branch -M master
+echo "Initial project code with A commit" >> app.txt
+git add app.txt
+git commit -m "Initial commit A"
+git remote add origin https://github.com
+git remote -v
+git push -u origin master
+echo "code added by local developer with commit B" >> app.txt
+git add app.txt
+git commit -m "Add local developer code with B commit"
+git fetch origin
+git log --oneline origin/master
+git log --oneline master
+git rebase origin/master
+git rebase --continue
+git log --oneline --graph --all
+cat app.txt
+git push origin master
+git branch -vv
+git status
