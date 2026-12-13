@@ -1,0 +1,15 @@
+mkdir exp4-cloning
+cd exp4-cloning
+git clone https://github.com
+cd beginner-html-site-styled
+start index.html
+git remote -v
+git log --oneline -5
+
+# Alternative: Simulating Remote Cloning Locally
+mkdir exp4-local-remote
+cd exp4-local-remote
+git init --bare central-remote.git
+git clone central-remote.git local-copy
+cd local-copy
+git remote -v

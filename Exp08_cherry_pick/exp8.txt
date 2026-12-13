@@ -1,0 +1,22 @@
+[10:51 pm, 13/12/2026] Laxmi.Mallappadavar: mkdir exp8-cherry-pick
+cd exp8-cherry-pick
+git init
+git checkout -B master
+echo "First base code in master branch" > base.txt
+git add base.txt
+git commit -m "Initial commit on master"
+git checkout -b source-branch
+echo "Feature part 1" > part1.txt
+git add part1.txt
+git commit -m "feat: Add part 1"
+[10:51 pm, 13/12/2026] Laxmi.Mallappadavar: echo "Feature part 2" > part2.txt
+git add part2.txt
+git commit -m "feat: Add part 2"
+echo "Feature part 3" > part3.txt
+git add part3.txt
+git commit -m "feat: Add part 3"
+git log --oneline
+git checkout master
+git cherry-pick <start-commit-id>^..<end-commit-id>
+git log --oneline --graph
+ls

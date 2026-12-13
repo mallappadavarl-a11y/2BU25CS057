@@ -1,0 +1,16 @@
+[10:49 pm, 13/12/2026] Laxmi.Mallappadavar: mkdir merge-exp
+cd merge-exp
+git init
+git checkout -B master
+echo "<p> WEL-COME TO GIT PROJECT MANAGEMENT WITH GIT-III (A) DIV<p>" > index.html
+touch index.html
+git add index.html
+git commit -m "first html code"
+git checkout -b feature-branch
+[10:49 pm, 13/12/2026] Laxmi.Mallappadavar: echo "p { color: Red; }" > COL.css
+touch color.css
+git add color.css
+git commit -m "Feature-branch: create colouring css file"
+git checkout master
+git merge feature-branch --no-ff -m "Merge branch 'feature-branch' into master: Integrated css with html of master branch"
+git log --oneline --graph -n 3
